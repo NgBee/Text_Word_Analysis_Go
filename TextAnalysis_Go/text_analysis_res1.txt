@@ -1,0 +1,316 @@
+开始分析
+Enter <program>
+Matched program (programsym)
+Matched test (ident)
+Matched ; (semicolon)
+Enter <block>
+Enter <const-declaration>
+Matched const (constsym)
+Matched pi (ident)
+Matched = (eql)
+Matched 3 (number)
+Matched , (comma)
+Matched e (ident)
+Matched = (eql)
+Matched 2 (number)
+Expected comma, but found ; (semicolon)
+Matched ; (semicolon)
+Exit <const-declaration>
+Enter <var-declaration>
+Matched var (varsym)
+Matched x (ident)
+Matched , (comma)
+Matched y (ident)
+Matched , (comma)
+Matched z (ident)
+Expected comma, but found ; (semicolon)
+Matched ; (semicolon)
+Exit <var-declaration>
+Matched procedure (proceduresym)
+Enter <procedure-declaration>
+Matched compute (ident)
+Matched ; (semicolon)
+Enter <block>
+Enter <const-declaration>
+Expected constsym, but found var (varsym)
+Exit <const-declaration>
+Enter <var-declaration>
+Matched var (varsym)
+Matched a (ident)
+Matched , (comma)
+Matched b (ident)
+Expected comma, but found ; (semicolon)
+Matched ; (semicolon)
+Exit <var-declaration>
+Enter <statement>
+Matched begin (beginsym)
+Enter <statement>
+Matched read (readsym)
+Matched ( (lparen)
+Matched x (ident)
+Matched ) (rparen)
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Matched read (readsym)
+Matched ( (lparen)
+Matched y (ident)
+Matched ) (rparen)
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Matched a (ident)
+Matched := (becomes)
+Enter <expression>
+Expected plus, but found x (ident)
+Expected minus, but found x (ident)
+Enter <term>
+Enter <factor>
+Matched x (ident)
+Exit <factor>
+Exit <term>
+Matched + (plus)
+Enter <term>
+Enter <factor>
+Matched y (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Matched b (ident)
+Matched := (becomes)
+Enter <expression>
+Expected plus, but found x (ident)
+Expected minus, but found x (ident)
+Enter <term>
+Enter <factor>
+Matched x (ident)
+Exit <factor>
+Matched * (times)
+Enter <factor>
+Matched y (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Matched if (ifsym)
+Enter <condition>
+Expected oddsym, but found a (ident)
+Enter <expression>
+Expected plus, but found a (ident)
+Expected minus, but found a (ident)
+Enter <term>
+Enter <factor>
+Matched a (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Expected eql, but found # (neq)
+Matched # (neq)
+Enter <expression>
+Expected plus, but found b (ident)
+Expected minus, but found b (ident)
+Enter <term>
+Enter <factor>
+Matched b (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Exit <condition>
+Matched then (thensym)
+Enter <statement>
+Matched write (writesym)
+Matched ( (lparen)
+Enter <expression>
+Expected plus, but found a (ident)
+Expected minus, but found a (ident)
+Enter <term>
+Enter <factor>
+Matched a (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Matched ) (rparen)
+Exit <statement>
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Exit <statement>
+Matched end (endsym)
+Exit <statement>
+Exit <block>
+Matched ; (semicolon)
+Exit <procedure-declaration>
+Enter <statement>
+Matched begin (beginsym)
+Enter <statement>
+Matched call (callsym)
+Matched compute (ident)
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Matched z (ident)
+Matched := (becomes)
+Enter <expression>
+Expected plus, but found ( (lparen)
+Expected minus, but found ( (lparen)
+Enter <term>
+Enter <factor>
+Matched ( (lparen)
+Enter <expression>
+Expected plus, but found x (ident)
+Expected minus, but found x (ident)
+Enter <term>
+Enter <factor>
+Matched x (ident)
+Exit <factor>
+Exit <term>
+Matched + (plus)
+Enter <term>
+Enter <factor>
+Matched y (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Matched ) (rparen)
+Exit <factor>
+Matched * (times)
+Enter <factor>
+Matched ( (lparen)
+Enter <expression>
+Expected plus, but found x (ident)
+Expected minus, but found x (ident)
+Enter <term>
+Enter <factor>
+Matched x (ident)
+Exit <factor>
+Exit <term>
+Matched - (minus)
+Enter <term>
+Enter <factor>
+Matched y (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Matched ) (rparen)
+Exit <factor>
+Matched / (slash)
+Enter <factor>
+Matched 2 (number)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Matched while (whilesym)
+Enter <condition>
+Expected oddsym, but found z (ident)
+Enter <expression>
+Expected plus, but found z (ident)
+Expected minus, but found z (ident)
+Enter <term>
+Enter <factor>
+Matched z (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Expected eql, but found > (gtr)
+Expected neq, but found > (gtr)
+Expected lss, but found > (gtr)
+Expected leq, but found > (gtr)
+Matched > (gtr)
+Enter <expression>
+Expected plus, but found 0 (number)
+Expected minus, but found 0 (number)
+Enter <term>
+Enter <factor>
+Matched 0 (number)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Exit <condition>
+Matched do (dosym)
+Enter <statement>
+Matched begin (beginsym)
+Enter <statement>
+Matched if (ifsym)
+Enter <condition>
+Matched odd (oddsym)
+Enter <expression>
+Expected plus, but found z (ident)
+Expected minus, but found z (ident)
+Enter <term>
+Enter <factor>
+Matched z (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Exit <condition>
+Matched then (thensym)
+Enter <statement>
+Matched write (writesym)
+Matched ( (lparen)
+Enter <expression>
+Expected plus, but found z (ident)
+Expected minus, but found z (ident)
+Enter <term>
+Enter <factor>
+Matched z (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Matched ) (rparen)
+Exit <statement>
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Matched z (ident)
+Matched := (becomes)
+Enter <expression>
+Expected plus, but found z (ident)
+Expected minus, but found z (ident)
+Enter <term>
+Enter <factor>
+Matched z (ident)
+Exit <factor>
+Exit <term>
+Matched - (minus)
+Enter <term>
+Enter <factor>
+Matched 1 (number)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Exit <statement>
+Matched end (endsym)
+Exit <statement>
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Matched write (writesym)
+Matched ( (lparen)
+Enter <expression>
+Expected plus, but found z (ident)
+Expected minus, but found z (ident)
+Enter <term>
+Enter <factor>
+Matched z (ident)
+Exit <factor>
+Exit <term>
+Exit <expression>
+Matched ) (rparen)
+Exit <statement>
+Matched ; (semicolon)
+Enter <statement>
+Exit <statement>
+Matched end (endsym)
+Exit <statement>
+Exit <block>
+Matched . (period)
+Exit <program>
+分析成功.

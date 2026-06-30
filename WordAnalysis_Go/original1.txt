@@ -1,0 +1,26 @@
+program test;
+const pi = 3, e = 2;
+var x, y, z;
+
+procedure compute;
+var a, b;
+begin
+  read(x);
+  read(y);
+  a := x + y;
+  b := x * y;
+  if a # b then
+    write(a);
+end;
+
+begin
+  call compute;
+  z := (x + y) * (x - y) / 2;
+  while z > 0 do
+  begin
+    if odd z then
+      write(z);
+    z := z - 1
+  end;
+  write(z);
+end.

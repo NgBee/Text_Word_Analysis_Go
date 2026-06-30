@@ -1,0 +1,12 @@
+program original3;
+var a,b;
+const pi = 3.14;
+
+procedure compute;
+var c,d
+begin
+    read(a);
+    read(b);
+    a := (c - d + b) * pi;
+    write(a);
+end.

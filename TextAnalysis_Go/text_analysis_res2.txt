@@ -1,0 +1,23 @@
+开始分析
+Enter <program>
+Matched program (programsym)
+Matched original3 (ident)
+Matched ; (semicolon)
+Enter <block>
+Enter <const-declaration>
+Expected constsym, but found var (varsym)
+Exit <const-declaration>
+Enter <var-declaration>
+Matched var (varsym)
+Matched a (ident)
+Matched , (comma)
+Matched b (ident)
+Expected comma, but found ; (semicolon)
+Matched ; (semicolon)
+Exit <var-declaration>
+Enter <statement>
+Exit <statement>
+Exit <block>
+Expected period, but found const (constsym)
+Exit <program>
+出错： 8: {value:const typ:constsym}
